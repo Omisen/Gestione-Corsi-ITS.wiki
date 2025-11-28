@@ -2,10 +2,10 @@
 
 ## 🟦 Fase 1 — Setup del Progetto
 - [x] Creazione repo GitHub
-- [ ] Struttura base backend Flask
-- [ ] Setup React client
-- [ ] Connessione MongoDB
-- [ ] Configurazione Faker per i dati fake
+- [x] Struttura base backend Flask
+- [x] Setup React client
+- [x] Connessione MongoDB
+- [x] Configurazione Faker per i dati fake
 
 ---
 
