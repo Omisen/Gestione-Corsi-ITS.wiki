@@ -23,7 +23,7 @@
 - [ ] Pagina Studenti
 - [ ] Pagina Esami
 - [ ] Dashboard statistiche
-- [ ] UI/UX base
+- [x] UI/UX base
 
 ---
 
