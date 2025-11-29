@@ -10,8 +10,8 @@
 ---
 
 ## 🟨 Fase 2 — Backend API
-- [ ] CRUD Moduli
-- [ ] CRUD Studenti
+- [x] CRUD Moduli
+- [x] CRUD Studenti
 - [ ] CRUD Esami
 - [ ] Endpoints media voti
 - [ ] Filtri esami ≥ 24
@@ -28,7 +28,7 @@
 ---
 
 ## 🟥 Fase 4 — Funzionalità Avanzate
-- [ ] Seed automatico (Faker)
+- [x] Seed automatico (Faker)
 - [ ] Autenticazione (opzionale)
 - [ ] Grafici performance
 
