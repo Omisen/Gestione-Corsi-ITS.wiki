@@ -13,8 +13,8 @@
 - [x] CRUD Moduli
 - [x] CRUD Studenti
 - [x] CRUD Esami
-- [ ] Endpoints media voti
-- [ ] Filtri esami ≥ 24
+- [x] Endpoints media voti
+- [x] Filtri esami ≥ 24
 
 ---
 
