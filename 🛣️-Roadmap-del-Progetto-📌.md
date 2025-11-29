@@ -12,7 +12,7 @@
 ## 🟨 Fase 2 — Backend API
 - [x] CRUD Moduli
 - [x] CRUD Studenti
-- [ ] CRUD Esami
+- [x] CRUD Esami
 - [ ] Endpoints media voti
 - [ ] Filtri esami ≥ 24
 
